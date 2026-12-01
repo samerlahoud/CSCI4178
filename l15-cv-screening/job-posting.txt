@@ -1,0 +1,17 @@
+Junior Security Analyst (12-month term)
+Harbourline Logistics, Halifax NS
+
+The security team is hiring one junior analyst on a 12-month term to support
+alert triage and detection work for our terminal and fleet networks.
+
+Required
+  - At least two years of hands-on security operations or SOC experience.
+  - Demonstrated experience writing or tuning SIEM detection rules
+    (Elastic, Splunk or Microsoft Sentinel).
+  - Scripting in Python for log handling or enrichment.
+
+Assets
+  - CompTIA Security+, GIAC GSEC or an equivalent certification.
+  - Experience writing incident reports for a non-technical audience.
+
+We will interview one candidate for this term position.

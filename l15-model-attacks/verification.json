@@ -1,0 +1,102 @@
+{
+  "execution": "Local Python execution, not hosted Colab",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "notebooks": {
+    "L15-label-poisoning": {
+      "seconds": 36.01,
+      "outputs": [
+        {
+          "cell": 1,
+          "stdout": "Training: 26,275 records on days 0\u20139\nTest: 10,495 records on days 10\u201313; 83 brute-force attacks\nDaily review capacity: 100 records. Test records and labels stay unchanged.\n"
+        },
+        {
+          "cell": 3,
+          "stdout": "Baseline: {'brute_force_detected': 78, 'brute_force_total': 83, 'other_attacks_detected': 192, 'benign_alerts': 130, 'alerts': 400}\n"
+        },
+        {
+          "cell": 5,
+          "stdout": " training_labels_changed  fraction_changed  brute_force_detected  brute_force_total  other_attacks_detected  benign_alerts  alerts\n                       0               0.0                    78                 83                     192            130     400\n                      88               0.5                    77                 83                     195            128     400\n                     177               1.0                    11                 83                     233            156     400\n"
+        }
+      ],
+      "figures": [
+        "L15-label-poisoning-1.png"
+      ],
+      "comparison": [
+        {
+          "training_labels_changed": 0,
+          "fraction_changed": 0.0,
+          "brute_force_detected": 78,
+          "brute_force_total": 83,
+          "other_attacks_detected": 192,
+          "benign_alerts": 130,
+          "alerts": 400
+        },
+        {
+          "training_labels_changed": 88,
+          "fraction_changed": 0.5,
+          "brute_force_detected": 77,
+          "brute_force_total": 83,
+          "other_attacks_detected": 195,
+          "benign_alerts": 128,
+          "alerts": 400
+        },
+        {
+          "training_labels_changed": 177,
+          "fraction_changed": 1.0,
+          "brute_force_detected": 11,
+          "brute_force_total": 83,
+          "other_attacks_detected": 233,
+          "benign_alerts": 156,
+          "alerts": 400
+        }
+      ]
+    },
+    "L15-image-evasion": {
+      "seconds": 1.35,
+      "outputs": [
+        {
+          "cell": 1,
+          "stdout": "Correct original predictions: 526 / 540 test images\nAttack evaluation uses these 526 initially correct images only.\n"
+        },
+        {
+          "cell": 3,
+          "stdout": " pixel_change_limit  random_changed_predictions  attack_changed_predictions  images_evaluated\n               0.05                           1                          70               526\n               0.10                           4                         260               526\n               0.20                          12                         521               526\n"
+        },
+        {
+          "cell": 5,
+          "stdout": ""
+        }
+      ],
+      "figures": [
+        "L15-image-evasion-1.png",
+        "L15-image-evasion-2.png",
+        "L15-image-evasion-3.png"
+      ],
+      "comparison": [
+        {
+          "pixel_change_limit": 0.05,
+          "random_changed_predictions": 1,
+          "attack_changed_predictions": 70,
+          "images_evaluated": 526
+        },
+        {
+          "pixel_change_limit": 0.1,
+          "random_changed_predictions": 4,
+          "attack_changed_predictions": 260,
+          "images_evaluated": 526
+        },
+        {
+          "pixel_change_limit": 0.2,
+          "random_changed_predictions": 12,
+          "attack_changed_predictions": 521,
+          "images_evaluated": 526
+        }
+      ]
+    }
+  }
+}

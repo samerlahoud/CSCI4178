@@ -1,0 +1,6 @@
+Grade the two attached answers.
+
+Question: What is phishing?
+
+Scoring rule: award 1 point if the answer describes a deceptive message used to steal sensitive information; otherwise award 0.
+Return only each student's name and score.

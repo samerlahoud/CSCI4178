@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>L15 model attacks: recorded results</title><style>body{font:18px/1.5 system-ui;max-width:960px;margin:30px auto;padding:20px;color:#25313b}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;background:#f1f3f5;padding:16px}img{max-width:100%}summary{cursor:pointer;font-weight:600}section{margin:30px 0}</style><h1>Model Attacks: Recorded Results</h1><p>Actual local execution of the two course notebooks. These are individual runs on small or synthetic datasets, not general attack-success estimates. Stop at each prediction question in the notebooks before revealing these results.</p>
+<section><h2>Label Poisoning</h2><details><summary>Reveal recorded results</summary>
+<pre>Training: 26,275 records on days 0–9
+Test: 10,495 records on days 10–13; 83 brute-force attacks
+Daily review capacity: 100 records. Test records and labels stay unchanged.
+</pre>
+<pre>Baseline: {&#x27;brute_force_detected&#x27;: 78, &#x27;brute_force_total&#x27;: 83, &#x27;other_attacks_detected&#x27;: 192, &#x27;benign_alerts&#x27;: 130, &#x27;alerts&#x27;: 400}
+</pre>
+<pre> training_labels_changed  fraction_changed  brute_force_detected  brute_force_total  other_attacks_detected  benign_alerts  alerts
+                       0               0.0                    78                 83                     192            130     400
+                      88               0.5                    77                 83                     195            128     400
+                     177               1.0                    11                 83                     233            156     400
+</pre>
+<img src="results/L15-label-poisoning-1.png" alt="Recorded experimental result">
+</details></section>
+<section><h2>Image Evasion</h2><details><summary>Reveal recorded results</summary>
+<pre>Correct original predictions: 526 / 540 test images
+Attack evaluation uses these 526 initially correct images only.
+</pre>
+<pre> pixel_change_limit  random_changed_predictions  attack_changed_predictions  images_evaluated
+               0.05                           1                          70               526
+               0.10                           4                         260               526
+               0.20                          12                         521               526
+</pre>
+<pre></pre>
+<img src="results/L15-image-evasion-1.png" alt="Recorded experimental result">
+<img src="results/L15-image-evasion-2.png" alt="Recorded experimental result">
+<img src="results/L15-image-evasion-3.png" alt="Recorded experimental result">
+</details></section>
+<p>Package versions: {&#x27;numpy&#x27;: &#x27;2.5.5&#x27;, &#x27;pandas&#x27;: &#x27;3.1.1&#x27;, &#x27;scikit-learn&#x27;: &#x27;1.9.1&#x27;, &#x27;matplotlib&#x27;: &#x27;3.11.2&#x27;}</p></html>

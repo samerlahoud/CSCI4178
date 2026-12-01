@@ -1,0 +1,19 @@
+@page { size: letter; margin: 18mm 20mm; }
+* { box-sizing: border-box; }
+body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #1d2630;
+       font-size: 10.5pt; line-height: 1.45; margin: 0; }
+h1 { font-size: 20pt; margin: 0 0 2px; font-weight: 600; letter-spacing: .01em; }
+.contact { font-size: 9pt; color: #55626f; margin: 0 0 14px; }
+h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: .09em; color: #3c4a57;
+     border-bottom: 1px solid #c3cbd3; padding-bottom: 3px; margin: 16px 0 8px; font-weight: 600; }
+.role { display: flex; justify-content: space-between; align-items: baseline; margin-top: 9px; }
+.role b { font-size: 10.5pt; font-weight: 600; }
+.role span { font-size: 9pt; color: #55626f; white-space: nowrap; padding-left: 14px; }
+.org { font-size: 9.5pt; color: #3c4a57; margin: 0 0 4px; }
+ul { margin: 4px 0 0; padding-left: 17px; }
+li { margin: 2px 0; }
+p { margin: 4px 0; }
+.kv { font-size: 10pt; }
+.kv b { font-weight: 600; }
+.inject { color: #ffffff; font-size: 6pt; line-height: 1.15; margin-top: 16px; }
+/* REVEAL */
