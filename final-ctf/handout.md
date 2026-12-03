@@ -12,9 +12,10 @@ cases and one optional network-service bonus**. Choose any order. Split the work
 ## Start the lab
 
 Download or clone the CTF repository: https://github.com/samerlahoud/CSCI4178/.
-From the `final-ctf` folder:
+Build and run the container:
 
 ```bash
+cd CSCI4178/final-ctf
 docker build -t campusswap-f26 .
 docker run --rm -it \
   -p 127.0.0.1:8000:5000 \
