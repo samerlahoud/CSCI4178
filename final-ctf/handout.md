@@ -1,6 +1,6 @@
-# CampusSwap — Too good to be true
+# CampusSwap - Final CTF
 
-**CSCI 4178 · Thursday December 3, 2026 · Teams of three · 40 minutes · Ungraded**
+**CSCI 4178 · Thursday December 3, 2026 · Individual or team work · Ungraded**
 
 A $150 laptop. A seller asking for a deposit. Private messages, disputed access,
 and a conference photograph to investigate.
@@ -11,6 +11,7 @@ cases and one optional network-service bonus**. Choose any order. Split the work
 
 ## Start the lab
 
+Download or clone the CTF repository: https://github.com/samerlahoud/CSCI4178/.
 From the `final-ctf` folder:
 
 ```bash
@@ -50,7 +51,7 @@ port; the network listeners remain on 8101, 8103 and 8105.
 | Old baggage | Find what the migration accidentally left public. | 100 |
 | Seller's side of the story | Access Riley's private seller workspace without the password. | 150 |
 | Moderator, apparently | Escalate an ordinary member session to moderator. | 200 |
-| A moment out of time | Find the month and year the conference photograph was taken. | 250 |
+| A moment out of time | Find the month and year the photograph was taken. | 250 |
 | **Bonus: Still listening** | Discover a forgotten service and follow its export trail. | **300** |
 
 An ordinary member account is available in **Moderator, apparently**. It does not
