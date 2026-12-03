@@ -1,0 +1,10 @@
+web/gradebook.db
+web/data/
+tests/
+INSTRUCTOR.md
+__pycache__/
+*.pyc
+.DS_Store
+web/PXL_*.jpg
+box/
+tools/

@@ -1,0 +1,26 @@
+# CampusSwap final CTF
+# Tracked = student material. Everything below stays out of the repo, so a push
+# to GitHub ships only what students should get.
+
+# Instructor-only answer material
+INSTRUCTOR.md
+tests/
+tools/
+
+# Runtime state and secrets. Recreated by the app on first run (see State.__init__
+# in web/core.py: web/data/ is made and seeded, receipt.key is generated).
+web/data/
+web/gradebook.db
+
+# Instructor photo source: the date is in the filename (2026-06-02).
+# Students get the metadata-stripped web/static/conference.jpg instead.
+web/PXL_*.jpg
+
+# Empty scaffold
+box/
+
+# Python and macOS cruft
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
